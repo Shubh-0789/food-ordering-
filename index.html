@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Canteen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍔 College Canteen</h1>
+        <p>Fresh Food, Happy Students!</p>
+    </header>
+
+    <main>
+        <section class="menu">
+            <h2>Our Food Menu</h2>
+
+            <div class="food-container">
+
+                <div class="food-card">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+                    <h3>Burger</h3>
+                    <p>Price: ₹80</p>
+                    <button onclick="addToCart('Burger', 80)">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <div class="food-card">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Pizza">
+                    <h3>Pizza</h3>
+                    <p>Price: ₹150</p>
+                    <button onclick="addToCart('Pizza', 150)">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <div class="food-card">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500" alt="Samosa">
+                    <h3>Samosa</h3>
+                    <p>Price: ₹20</p>
+                    <button onclick="addToCart('Samosa', 20)">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <div class="food-card">
+                    <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500" alt="Noodles">
+                    <h3>Noodles</h3>
+                    <p>Price: ₹70</p>
+                    <button onclick="addToCart('Noodles', 70)">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <div class="food-card">
+                    <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500" alt="Sandwich">
+                    <h3>Sandwich</h3>
+                    <p>Price: ₹60</p>
+                    <button onclick="addToCart('Sandwich', 60)">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <div class="food-card">
+                    <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=500" alt="Milkshake">
+                    <h3>Milkshake</h3>
+                    <p>Price: ₹50</p>
+                    <button onclick="addToCart('Milkshake', 50)">
+                        Add to Cart
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="cart">
+            <h2>🛒 Your Cart</h2>
+
+            <ul id="cart-items">
+                <li>Your cart is empty!</li>
+            </ul>
+
+            <h3>Total Bill: ₹<span id="total">0</span></h3>
+
+            <button class="clear-btn" onclick="clearCart()">
+                Clear Cart
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 College Canteen | Designed for Students</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
